@@ -1,1 +1,1 @@
-Welcome to the ISHR2016 wiki!
+Welcome to the ISHR 2016 Hackathon wiki!
