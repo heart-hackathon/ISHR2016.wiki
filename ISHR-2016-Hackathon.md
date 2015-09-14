@@ -20,4 +20,5 @@ Collaborative data analysis to … understand cardiac … XX pathways? We encour
 * Omics Scientists, Biologists, Cardiologists
 * Hackers and Mentors
 
+## Project Ideas
 **Please send any comments or questions to:** https://groups.google.com/forum/#!forum/hearthackathon
