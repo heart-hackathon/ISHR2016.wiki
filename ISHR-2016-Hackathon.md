@@ -8,9 +8,6 @@ We are hosting a biomedical Hackathon that explicitly encourages the participati
 ## Scientific Theme
 The overarching theme of the 1st Heart Hackathon (Heart-bits) is **disease signature discovery from omics phenotyping** data as well as its applications in hypothesis generation and data-driven biology. 
 
-## Program Details
-To reach broad audience, we have designed the event to comprise both a “general audience track” and a “hacker track”. The general track will include a two-hour demo session and the project summary/presentation session. The “hacker track” will further include an additional day-long session for spontaneous tool building and collaborative analysis. 
-
 ## Project Ideas
 Hacking teams are free to explore creative ideas for tool creation and collaborative analysis of signatures, pathways, or networks within the theme of the event. Possible projects include but are not limited to:
 
@@ -30,5 +27,6 @@ Hacking teams are free to explore creative ideas for tool creation and collabora
 * Omics Scientists, Biologists, Cardiologists
 * Hackers and Mentors
 
+** Program Details:** To reach broad audience, we have designed the event to comprise both a “general audience track” and a “hacker track”. The general track will include a two-hour demo session and the project summary/presentation session. The “hacker track” will further include an additional day-long session for spontaneous tool building and collaborative analysis. 
 
 **Please send any comments or questions to:** https://groups.google.com/forum/#!forum/hearthackathon
