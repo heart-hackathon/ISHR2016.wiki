@@ -27,6 +27,6 @@ Hacking teams are free to explore creative ideas for tool creation and collabora
 * Omics Scientists, Biologists, Cardiologists
 * Hackers and Mentors
 
-** Program Details:** To reach broad audience, we have designed the event to comprise both a “general audience track” and a “hacker track”. The general track will include a two-hour demo session and the project summary/presentation session. The “hacker track” will further include an additional day-long session for spontaneous tool building and collaborative analysis. 
+**Program Details:** To reach broad audience, we have designed the event to comprise both a “general audience track” and a “hacker track”. The general track will include a two-hour demo session and the project summary/presentation session. The “hacker track” will further include an additional day-long session for spontaneous tool building and collaborative analysis. 
 
 **Please send any comments or questions to:** https://groups.google.com/forum/#!forum/hearthackathon
