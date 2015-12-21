@@ -10,7 +10,7 @@ The overarching theme of the 1st Heart Hackathon (Heart-bits) is **disease signa
 
 
 ## Schedule
-**Date:** At the ISHR World Congress (April 18-21, 2016)
+**Date:** At the ISHR World Congress (April 18-21, 2016)(#Exact date, time and program are to be announced)
 
 **Venue:** Buenos Aires, Argentina
 
