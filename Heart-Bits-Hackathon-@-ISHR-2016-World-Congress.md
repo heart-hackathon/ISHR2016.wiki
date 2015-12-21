@@ -47,6 +47,7 @@ Up to 3 Travel Awards are available for ECIs (early career investigators) planni
 * Awardee must participate in all sessions of the Hackathon. 
 * Interested applicants should submit a 500-word summary on future Hackathon ideas and their CV as a single pdf to admin@heartbd2k.org. 
 
-## Please sign up or RSVP@https://ishr-heartbits.eventbrite.com
+## RSVP
+Please sign up @ https://ishr-heartbits.eventbrite.com
 
 **Please send any comments or questions to:** https://groups.google.com/forum/#!forum/hearthackathon
