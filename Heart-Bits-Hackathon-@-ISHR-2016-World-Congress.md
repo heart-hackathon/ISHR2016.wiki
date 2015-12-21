@@ -34,11 +34,11 @@ Hacking teams are free to explore creative ideas for tool creation and collabora
 ## **Preliminary Program:** 
 To reach broad audience, we have designed the event to comprise both a “General Audience Track” and a “Hacker track”. The General Track will include a two-hour "Introduction to Big Data" session and a "project presentation session". The Hacker Track will include a "Machine Learning for CVD" and a "Collaborative Analysis" session. 
 
-**Big Data Introduction** - learn about data commons, big data ecosystems, hackathons/code fests
+**Big Data Introduction** - learn about data commons, big data ecosystems, hackathons/code fests.
 
-**Machine Learning Practicum for CVD**- get hands on experience with machine learning with provided datasets
+**Machine Learning Practicum for CVD** - get hands on experience with machine learning with provided datasets.
 
-**Collaborative Data Analysis and Ideathons** - form free groups and collaborate to analyze data or propose new ideas
+**Collaborative Data Analysis and Ideathons** - form free groups and collaborate to analyze data or propose new ideas.
 
 
 ## **Travel Awards:** 
