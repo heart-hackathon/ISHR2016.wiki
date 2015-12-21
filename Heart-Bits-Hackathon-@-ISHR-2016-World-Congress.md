@@ -22,16 +22,16 @@ The overarching theme of the 1st Heart Hackathon (Heart-bits) is **disease signa
 
 
 ## **Preliminary Program:** 
-To reach broad audience, we have designed the event to comprise both a “General Audience Track” and a “Hacker Track”. The General Track will include a two-hour "Big Data Introduction" session and a "Project Presentation" session. The Hacker Track will include a "Machine Learning for CVD" and a "Collaborative Analysis" session. 
+To reach broad audience, we have designed the event to comprise both a “General Audience Track” and a “Hacking Track”. The General Track will include a two-hour "Big Data Introduction" session and a "Project Presentation" session. The Hacker Track will include a "Machine Learning for CVD" and a "Collaborative Analysis" session. 
 
 **1. Big Data Introduction** - (general track) learn about emerging data science themes in biomedical research including big data ecosystems, data commons, data science solutions, and hackathons/code fests.
 
-**2. Machine Learning Practicum** - (hacker track) get hands on experience with machine learning package algorithms, following a tutorial for beginners to analyze a provided dataset.
+**2. Machine Learning Practicum** - (hacking track) get hands on experience with machine learning package algorithms, following a tutorial for beginners to analyze a provided dataset.
 
-**3. Collaborative Data Analysis/Ideathons** - (hacker track) form free-style hacking groups or use existing software tools to engage in collaborative data analysis and visualization. Hacking teams are free to explore creative ideas for tool creation and collaborative analysis of signatures, pathways, or networks within the theme of the event.  Alternatively, brainstorm with participants in an "Ideathon" to propose data science approaches to understanding cardiovascular diseases and present the resulting ideas to the audience.
+**3. Collaborative Data Analysis/Ideathons** - (hacking track) form free-style hacking groups or use existing software tools to engage in collaborative data analysis and visualization. Hacking teams are free to explore creative ideas for tool creation and collaborative analysis of signatures, pathways, or networks within the theme of the event.  Alternatively, brainstorm with participants in an "Ideathon" to propose data science approaches to understanding cardiovascular diseases and present the resulting ideas to the audience.
 
 
-Possible projects for the hacker track include but are not limited to:
+Possible projects for the hacking track include but are not limited to:
 
 - Network analysis, data modeling, and visualization using new or existing tools
 - Tools and APIs for functional annotations of omics expression datasets
