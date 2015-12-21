@@ -1,6 +1,5 @@
 ## Why Hackathon?
-Hackathons (or “code fests”) are a fun away to bring together diverse audiences to synergize ideas for problem solving. Recent Biomedical Hackathons have led to published algorithms that outperform academic software, as well as data science tools that became widely utilized and subsequently gained independent funding. 
-
+Hackathons (or “code fests”) are a fun away to bring together diverse audiences to synergize ideas for problem solving. Recent Biomedical Hackathons have led to a number of data science tools that became widely utilized and subsequently gained independent funding.
 
 ## Programmatic Theme
 We are hosting a biomedical Hackathon that explicitly encourages the participation of biologists and clinicians, not just programmers. Although programmers are adept in prototyping software solutions for well-defined computational tasks, we believe there is tremendous value in having biomedical investigators advise on motivating use cases and provide valuable scientific contexts for spontaneous projects. 
@@ -11,7 +10,7 @@ The overarching theme of the 1st Heart Hackathon (Heart-bits) is **disease signa
 
 
 ## Schedule
-**Date:** During the ISHR World Congress (April 18-21, 2016)
+**Date:** At the ISHR World Congress (April 18-21, 2016)
 
 **Venue:** Buenos Aires, Argentina
 
@@ -25,15 +24,14 @@ The overarching theme of the 1st Heart Hackathon (Heart-bits) is **disease signa
 ## **Preliminary Program:** 
 To reach broad audience, we have designed the event to comprise both a “General Audience Track” and a “Hacker track”. The General Track will include a two-hour "Introduction to Big Data" session and a "project presentation session". The Hacker Track will include a "Machine Learning for CVD" and a "Collaborative Analysis" session. 
 
-**1. Big Data Introduction** - learn about data commons, big data ecosystems, hackathons/code fests.
+**1. Big Data Introduction** - learn about emerging data science themes in biomedical research including big data ecosystems, data commons, data science solutions, and hackathons/code fests.
 
-**2. Machine Learning Practicum for CVD** - get hands on experience with machine learning with provided datasets.
+**2. Machine Learning Practicum** - get hands on experience with machine learning packages algorithms, following a tutorial for beginners to analyze a provided dataset.
 
-**3. Collaborative Data Analysis and Ideathons** - form free groups and collaborate to analyze data or propose new ideas.
+**3. Collaborative Data Analysis/Ideathons** - (Hacker track) form free-style hacking groups or use existing software tools to engage in collaborative data analysis and visualization. Hacking teams are free to explore creative ideas for tool creation and collaborative analysis of signatures, pathways, or networks within the theme of the event.  Alternatively, brainstorm with participants in an "Ideathon" to propose data science approaches to understanding cardiovascular diseases and present the resulting ideas to the audience.
 
-Hacking teams are free to explore creative ideas for tool creation and collaborative analysis of signatures, pathways, or networks within the theme of the event. 
 
-Possible projects include but are not limited to:
+Possible projects for the Hacker track include but are not limited to:
 
 - Network analysis, data modeling, and visualization using new or existing tools
 - Tools and APIs for functional annotations of omics expression datasets
@@ -44,9 +42,9 @@ Possible projects include but are not limited to:
 
 
 ## **Travel Awards:** 
-Up to 3 Travel Awards are available for ECI (early career investigator)
+Up to 3 Travel Awards are available for ECIs (early career investigators) planning to attend the event:
 * Awards will be for a total of $500 and will be given to support travel expenses. 
 * Awardee must participate in all sessions of the Hackathon. 
-* Interested applicants should submit a 500-word summary on possible and future Hackathon ideas and their CV as a single pdf to admin@heartbd2k.org. 
+* Interested applicants should submit a 500-word summary on future Hackathon ideas and their CV as a single pdf to admin@heartbd2k.org. 
 
 **Please send any comments or questions to:** https://groups.google.com/forum/#!forum/hearthackathon
