@@ -50,4 +50,5 @@ Up to 3 Travel Awards are available for ECIs (early career investigators) planni
 ## RSVP
 Please sign up @ https://ishr-heartbits.eventbrite.com
 
-**Please send any comments or questions to:** https://groups.google.com/forum/#!forum/hearthackathon
+## Questions or Comments
+Please send any comments or questions to: https://groups.google.com/forum/#!forum/hearthackathon
