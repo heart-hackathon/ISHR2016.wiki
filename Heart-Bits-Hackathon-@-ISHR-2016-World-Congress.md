@@ -45,7 +45,7 @@ Possible projects for the Hacker track include but are not limited to:
 Up to 3 Travel Awards are available for ECIs (early career investigators) planning to attend the event:
 * Awards will be for a total of $500 and will be given to support travel expenses. 
 * Awardee must participate in all sessions of the Hackathon. 
-* Interested applicants should submit a 500-word summary on future Hackathon ideas and their CV as a single pdf to admin@heartbd2k.org. 
+* Interested applicants should submit a 500-word summary on future Hackathon ideas and their CV as a single pdf to hackathons@heartbd2k.org. 
 
 ## RSVP
 Please sign up @ https://ishr-heartbits.eventbrite.com
