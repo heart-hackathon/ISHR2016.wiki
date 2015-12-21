@@ -10,15 +10,6 @@ We are hosting a biomedical Hackathon that explicitly encourages the participati
 The overarching theme of the 1st Heart Hackathon (Heart-bits) is **disease signature discovery from omics phenotyping** data as well as its applications in hypothesis generation and data-driven biology. 
 
 
-## Project Ideas
-Hacking teams are free to explore creative ideas for tool creation and collaborative analysis of signatures, pathways, or networks within the theme of the event. Possible projects include but are not limited to:
-
-- Network analysis, data modeling, and visualization using new or existing tools
-- Tools and APIs for functional annotations of omics expression datasets
-- Pathway analysis and hypothesis generation from the provided datasets
-- Projects to promote public access and consumption of scientific data
-
-
 ## Schedule
 **Date:** During the ISHR World Congress (April 18-21, 2016)
 
@@ -34,11 +25,22 @@ Hacking teams are free to explore creative ideas for tool creation and collabora
 ## **Preliminary Program:** 
 To reach broad audience, we have designed the event to comprise both a “General Audience Track” and a “Hacker track”. The General Track will include a two-hour "Introduction to Big Data" session and a "project presentation session". The Hacker Track will include a "Machine Learning for CVD" and a "Collaborative Analysis" session. 
 
-**Big Data Introduction** - learn about data commons, big data ecosystems, hackathons/code fests.
+**1. Big Data Introduction** - learn about data commons, big data ecosystems, hackathons/code fests.
 
-**Machine Learning Practicum for CVD** - get hands on experience with machine learning with provided datasets.
+**2. Machine Learning Practicum for CVD** - get hands on experience with machine learning with provided datasets.
 
-**Collaborative Data Analysis and Ideathons** - form free groups and collaborate to analyze data or propose new ideas.
+**3. Collaborative Data Analysis and Ideathons** - form free groups and collaborate to analyze data or propose new ideas.
+
+Hacking teams are free to explore creative ideas for tool creation and collaborative analysis of signatures, pathways, or networks within the theme of the event. 
+
+Possible projects include but are not limited to:
+
+- Network analysis, data modeling, and visualization using new or existing tools
+- Tools and APIs for functional annotations of omics expression datasets
+- Pathway analysis and hypothesis generation from the provided datasets
+- Projects to promote public access and consumption of scientific data
+
+**4. Project Summary and Presentation** - 
 
 
 ## **Travel Awards:** 
