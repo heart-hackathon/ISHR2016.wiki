@@ -6,7 +6,7 @@ We are hosting a biomedical Hackathon that explicitly encourages the participati
 
 
 ## Scientific Theme
-The overarching theme of the 1st Heart Hackathon (Heart-bits) is **disease signature discovery from omics phenotyping** data as well as its applications in hypothesis generation and data-driven biology. 
+The overarching theme of the 1st Heart Hackathon (Heart-bits) is **disease signature discovery from phenotyping** data as well as its applications in hypothesis generation and data-driven biology. 
 
 
 ## Schedule
