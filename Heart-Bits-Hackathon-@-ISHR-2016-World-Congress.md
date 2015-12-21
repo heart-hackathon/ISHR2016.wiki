@@ -1,12 +1,14 @@
 ## Why Hackathon?
-
 Hackathons (or “code fests”) are a fun away to bring together diverse audiences to synergize ideas for problem solving. Recent Biomedical Hackathons have led to published algorithms that outperform academic software, as well as data science tools that became widely utilized and subsequently gained independent funding. 
+
 
 ## Programmatic Theme
 We are hosting a biomedical Hackathon that explicitly encourages the participation of biologists and clinicians, not just programmers. Although programmers are adept in prototyping software solutions for well-defined computational tasks, we believe there is tremendous value in having biomedical investigators advise on motivating use cases and provide valuable scientific contexts for spontaneous projects. 
 
+
 ## Scientific Theme
 The overarching theme of the 1st Heart Hackathon (Heart-bits) is **disease signature discovery from omics phenotyping** data as well as its applications in hypothesis generation and data-driven biology. 
+
 
 ## Project Ideas
 Hacking teams are free to explore creative ideas for tool creation and collaborative analysis of signatures, pathways, or networks within the theme of the event. Possible projects include but are not limited to:
@@ -16,8 +18,9 @@ Hacking teams are free to explore creative ideas for tool creation and collabora
 - Pathway analysis and hypothesis generation from the provided datasets
 - Projects to promote public access and consumption of scientific data
 
+
 ## Schedule
-**Date:** April 19-21, 2016
+**Date:** During the ISHR World Congress (April 18-21, 2016)
 
 **Venue:** Buenos Aires, Argentina
 
@@ -27,6 +30,21 @@ Hacking teams are free to explore creative ideas for tool creation and collabora
 * Omics Scientists, Biologists, Cardiologists
 * Hackers and Mentors
 
-**Program Details:** To reach broad audience, we have designed the event to comprise both a “general audience track” and a “hacker track”. The general track will include a two-hour demo session and the project summary/presentation session. The “hacker track” will further include an additional day-long session for spontaneous tool building and collaborative analysis. 
+
+## **Preliminary Program:** 
+To reach broad audience, we have designed the event to comprise both a “General Audience Track” and a “Hacker track”. The General Track will include a two-hour "Introduction to Big Data" session and a "project presentation session". The Hacker Track will include a "Machine Learning for CVD" and a "Collaborative Analysis" session. 
+
+**Big Data Introduction** - learn about data commons, big data ecosystems, hackathons/code fests
+
+**Machine Learning Practicum for CVD**- get hands on experience with machine learning with provided datasets
+
+**Collaborative Data Analysis and Ideathons** - form free groups and collaborate to analyze data or propose new ideas
+
+
+## **Travel Awards:** 
+Up to 3 Travel Awards are available for ECI (early career investigator)
+* Awards will be for a total of $500 and will be given to support travel expenses. 
+* Awardee must participate in all sessions of the Hackathon. 
+* Interested applicants should submit a 500-word summary on possible and future Hackathon ideas and their CV as a single pdf to admin@heartbd2k.org. 
 
 **Please send any comments or questions to:** https://groups.google.com/forum/#!forum/hearthackathon
