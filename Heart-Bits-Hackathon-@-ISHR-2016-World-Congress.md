@@ -30,6 +30,8 @@ To reach broad audience, we have designed the event to comprise both a “Genera
 
 **3. Collaborative Data Analysis/Ideathons** - (hacking track) form free-style hacking groups or use existing software tools to engage in collaborative data analysis and visualization. Hacking teams are free to explore creative ideas for tool creation and collaborative analysis of signatures, pathways, or networks within the theme of the event.  Alternatively, brainstorm with participants in an "Ideathon" to propose data science approaches to understanding cardiovascular diseases and present the resulting ideas to the audience.
 
+**4. Mobile Cardiac Health Hackathon** - (hacking track) get hands-on experience acquiring and analysing mobile health data from research subjects, using either the Fitbit or Apple Watch APIs.
+
 
 Possible projects for the hacking track include but are not limited to:
 
