@@ -14,6 +14,8 @@ The overarching theme of the 1st Heart Hackathon (Heart-bits) is **disease signa
 
 **Venue:** Buenos Aires, Argentina
 
+**Room:** 204, 2nd floor of the UCA convention center 
+
 **Who:** We are looking for:
 
 * Clinicians, Basic Research Scientists (Faculty, Postdoc, Trainee, Student, etc.)
